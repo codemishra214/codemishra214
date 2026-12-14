@@ -20,9 +20,17 @@ Angular frontend + .NET BFF. Modules I built and shipped: Get Started onboarding
 
 ![Vision Scan — Overview](assets/vision-scan-overview.jpg)
 
-### HouseWalla — rental platform (my own product, staging)
+### genz.blog — story publishing platform (CoEfficiant)
 
-A rental platform for PGs and small landlords, built end to end as a Turborepo monorepo:
+A writing and publishing platform for Gen Z storytellers, live at [genz.blog](https://genz.blog). My work on it:
+
+- Publishing flows, library, profile and settings experiences
+- Production-grade responsive fixes across the platform
+- A Remotion-based story-to-video engine that turns published stories into short videos
+
+### Rental platform — personal product (staging)
+
+A rental platform for PGs and small landlords that I built end to end as a Turborepo monorepo:
 
 - **NestJS** GraphQL API + **Next.js** web · **Prisma / PostgreSQL 16**
 - JWT auth, role-based access (renter / owner / staff), phone masking with audit-logged reveal
@@ -30,12 +38,6 @@ A rental platform for PGs and small landlords, built end to end as a Turborepo m
 - GitHub Actions + CircleCI · Docker + Caddy on Oracle Cloud
 
 Status: active development, staging verified, go-live in preparation.
-
-![HouseWalla — Owner dashboard](assets/housewalla-owner-dashboard.jpg)
-
-### genz.blog — story publishing platform
-
-A writing platform for Gen Z stories, with a Remotion-based story-to-video engine that turns stories into short videos.
 
 ## Stack
 
